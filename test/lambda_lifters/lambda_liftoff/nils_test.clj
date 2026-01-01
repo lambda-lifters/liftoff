@@ -1,6 +1,5 @@
 (ns lambda-lifters.lambda-liftoff.nils_test
   (:require [clojure.test :refer :all]
-            [hashp.preload]
             [lambda-lifters.lambda-liftoff.nils :as nils]))
 
 (deftest remove-empty-values

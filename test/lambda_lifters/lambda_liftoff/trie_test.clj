@@ -1,6 +1,5 @@
 (ns lambda-lifters.lambda-liftoff.trie-test
   (:require [clojure.test :refer :all]
-            [hashp.preload]
             [lambda-lifters.lambda-liftoff.trie :as trie]))
 
 (deftest value-from-wikipedia

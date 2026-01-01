@@ -1,7 +1,6 @@
 (ns lambda-lifters.lambda-liftoff.zip-fetch
   (:require [clojure.java.io :as io]
-            [clojure.string :as str]
-            [hashp.preload])
+            [clojure.string :as str])
   (:import (java.net URI)
            (java.util.zip ZipEntry ZipInputStream)))
 

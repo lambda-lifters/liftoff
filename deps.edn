@@ -1,14 +1,13 @@
 {
  :paths   ["src" "resources"]
  :deps    {
-           dev.weavejester/hashp     {:mvn/version "0.4.0"}
            org.clojure/tools.logging {:mvn/version "1.3.0"}
            }
  :aliases {
            :test {:extra-paths ["test"]
                   :jvm-opts    []
                   :extra-deps  {
-                                dev.weavejester/hashp {:mvn/version "0.4.0"}
+                                dev.weavejester/hashp {:mvn/version "0.5.1"}
                                 lambdaisland/kaocha   {:mvn/version "1.91.1392"}
                                 }
                   :main-opts   ["-m" "kaocha.runner"]
